@@ -1,0 +1,4 @@
+import random
+
+def get_response(intent_data):
+    return random.choice(intent_data["responses"])
